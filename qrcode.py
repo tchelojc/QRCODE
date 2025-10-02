@@ -299,7 +299,7 @@ def main():
             "Número de telefone:",
             placeholder="+5511999999999",
             key="tel_input",
-            value="+5511999999999"
+            value="+5521993356195"
         )
     elif input_type == "E-mail":
         email_input = st.text_input(
@@ -377,7 +377,8 @@ def main():
                     # Exibe QR Code
                     st.subheader("🔮 Seu QR Code Gerado")
                     st.markdown('<div class="qr-container">', unsafe_allow_html=True)
-                    st.image(qr_img, use_column_width=True)
+                    # CORREÇÃO APLICADA AQUI ↓
+                    st.image(qr_img, use_container_width=True)
                     st.markdown('</div>', unsafe_allow_html=True)
                     
                     # Links de download
@@ -442,6 +443,6 @@ def main():
         </ul>
         </div>
         """, unsafe_allow_html=True)
-
+        
 if __name__ == "__main__":
     main()
