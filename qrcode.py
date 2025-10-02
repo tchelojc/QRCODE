@@ -299,7 +299,7 @@ def main():
             "Número de telefone:",
             placeholder="+5511999999999",
             key="tel_input",
-            value="+5521993356195"
+            value="+5511999999999"
         )
     elif input_type == "E-mail":
         email_input = st.text_input(
